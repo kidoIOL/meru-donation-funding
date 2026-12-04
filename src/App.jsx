@@ -37,7 +37,7 @@ function CauseCard({ cause, index, selected, onSelect }) {
 }
 
 function DonationForm({ cause }) {
-  const [amount, setAmount] = useState(1000);
+  const [amount, setAmount] = useState(100);
   const [message, setMessage] = useState("");
   const [isError, setIsError] = useState(false);
 
