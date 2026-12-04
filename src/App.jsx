@@ -7,7 +7,7 @@ const causes = [
   { name: "Food & essentials", icon: "⌂", description: "Provide meals and everyday necessities." },
   { name: "Housing & safety", icon: "◇", description: "Offer a stable place to focus." }
 ];
-const presets = [500, 1000, 2500, 5000];
+const presets = [50, 100, 250, 500];
 
 function Brand() {
   return <a className="brand" href="#top" aria-label="Meru University student support fund home"><span className="brand-mark">M</span><span>Meru University<span className="brand-dot">.</span></span></a>;
